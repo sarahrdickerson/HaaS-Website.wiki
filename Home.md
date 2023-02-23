@@ -11,4 +11,5 @@
 
 # Useful Docs
 [Setup](https://github.com/sarahrdickerson/ECE461L-TeamProject/wiki/Setup)
+[Design Specifications](https://github.com/sarahrdickerson/ECE461L-TeamProject/wiki/Design-Specifications)
 

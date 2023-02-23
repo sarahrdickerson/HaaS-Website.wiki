@@ -10,6 +10,6 @@
 [Checkpoint 1](https://docs.google.com/document/d/1zK8EMRKadODrwy85NXPGn0FDILaYicCiB2Htqw0KuVU/edit?usp=sharing)
 
 # Useful Docs
-[Setup](https://github.com/sarahrdickerson/ECE461L-TeamProject/wiki/Setup)
-[Design Specifications](https://github.com/sarahrdickerson/ECE461L-TeamProject/wiki/Design-Specifications)
+* [Setup](https://github.com/sarahrdickerson/ECE461L-TeamProject/wiki/Setup)
+* [Design Specifications](https://github.com/sarahrdickerson/ECE461L-TeamProject/wiki/Design-Specifications)
 

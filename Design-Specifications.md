@@ -6,6 +6,6 @@
 * #D9D9D9    
 * #284B63
 
-## Logos]
+## Logos
 (individual logos pushed to repo under frontend/assets)
 ![logoSpread](https://user-images.githubusercontent.com/38232393/221039792-5b5884e7-f834-4bf5-a96b-09f0faa4487b.png)
